@@ -23,7 +23,7 @@
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.0",
     "@types/node": "^26.6.6",
-    "@types/three": "0.187.0",
+    "@types/three": "0.188.0",
     "eslint": "^10.14.0",
     "eslint-config-prettier": "^10.1.8",
     "globals": "^17.14.0",
@@ -37,6 +37,6 @@
     "minimatch": "^11.0.12"
   },
   "dependencies": {
-    "three": "0.187.0"
+    "three": "0.188.0"
   }
 }
